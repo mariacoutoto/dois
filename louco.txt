@@ -1,0 +1,6 @@
+#EXTM3U
+#EXTINF:-1
+https://top-movies-rakuten-tv-pt.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/prod
+uction-LiveChannel-6741/13d04735-f5a3-4e20-9d05-296cccdb1fd6/4.m3u8
+#EXTINF:-2
+https://top-movies-rakuten-tv-pt.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6741/13d04735-f5a3-4e20-9d05-296cccdb1fd6/4.m3u8
